@@ -1,0 +1,50 @@
+/* Constrain the Gutenberg canvas to email width when editing a dpemail_newsletter.
+   The --dpemail-email-width custom property is injected by the PHP enqueue via
+   wp_add_inline_style() based on the admin-configured default_email_width setting. */
+
+body.post-type-dpemail_newsletter .editor-styles-wrapper .is-root-container > *,
+body.post-type-dpemail_newsletter .editor-styles-wrapper .wp-block[data-align="wide"],
+body.post-type-dpemail_newsletter .editor-styles-wrapper .wp-block[data-align="full"] {
+    max-width: var(--dpemail-email-width, 600px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Visual frame around the canvas so the email width is unmistakable in the editor */
+body.post-type-dpemail_newsletter .editor-styles-wrapper {
+    background-color: #f0f0f1;
+    padding: 24px 0;
+}
+
+body.post-type-dpemail_newsletter .editor-styles-wrapper .is-root-container {
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-radius: 4px;
+    max-width: var(--dpemail-email-width, 600px);
+    margin: 0 auto;
+}
+
+/* Styles for the sidebar panels added in later M1 tasks */
+.dpemail-editor-panel label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.dpemail-editor-panel input[type="email"] {
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.dpemail-preheader-counter {
+    display: block;
+    font-size: 11px;
+    color: #646970;
+    margin-top: 4px;
+    text-align: right;
+}
+
+.dpemail-preheader-counter.is-over {
+    color: #d63638;
+    font-weight: 600;
+}

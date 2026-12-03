@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmailitWP Admin Styling Test</title>
+    <link rel="stylesheet" href="../assets/css/admin-common.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #f0f0f1;
+            margin: 0;
+            padding: 20px;
+        }
+        .test-section {
+            margin-bottom: 40px;
+        }
+        .test-title {
+            background: #23282d;
+            color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="emailit-container">
+        <div class="emailit-page-header">
+            <h1 class="emailit-page-title">EmailitWP Admin Styling Consistency Test</h1>
+            <p class="emailit-page-subtitle">Testing unified design system across all components</p>
+        </div>
+
+        <!-- Cards Test -->
+        <div class="test-section">
+            <div class="test-title">1. Card System Test</div>
+            <div class="emailit-grid emailit-grid-3">
+                <div class="emailit-card">
+                    <div class="emailit-card-header">
+                        <h3 class="emailit-card-title">Standard Card</h3>
+                    </div>
+                    <div class="emailit-card-body">
+                        <p>This is a standard card with header, body, and consistent styling.</p>
+                    </div>
+                </div>
+                
+                <div class="emailit-stat-card">
+                    <div class="emailit-stat-value">1,234</div>
+                    <div class="emailit-stat-label">Total Subscribers</div>
+                    <div class="emailit-stat-change positive">+5.2% from last month</div>
+                </div>
+                
+                <div class="emailit-card">
+                    <div class="emailit-card-header">
+                        <h3 class="emailit-card-title">Card with Footer</h3>
+                    </div>
+                    <div class="emailit-card-body">
+                        <p>This card demonstrates the footer section.</p>
+                    </div>
+                    <div class="emailit-card-footer">
+                        <div class="emailit-button-group emailit-button-group-end">
+                            <button class="button">Cancel</button>
+                            <button class="button button-primary">Save</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Form Elements Test -->
+        <div class="test-section">
+            <div class="test-title">2. Form Elements Test</div>
+            <div class="emailit-card">
+                <div class="emailit-card-header">
+                    <h3 class="emailit-card-title">Form Components</h3>
+                </div>
+                <div class="emailit-card-body">
+                    <div class="emailit-form-row">
+                        <div class="emailit-form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="user@example.com">
+                            <div class="emailit-form-description">Enter a valid email address</div>
+                        </div>
+                        <div class="emailit-form-group">
+                            <label>Status</label>
+                            <select>
+                                <option>Active</option>
+                                <option>Inactive</option>
+                                <option>Pending</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="emailit-filters">
+                        <div class="emailit-filter-group">
+                            <input type="search" placeholder="Search...">
+                            <select>
+                                <option>All Statuses</option>
+                                <option>Active</option>
+                                <option>Inactive</option>
+                            </select>
+                            <button class="button">Filter</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Status and Notices Test -->
+        <div class="test-section">
+            <div class="test-title">3. Status Elements Test</div>
+            <div class="emailit-grid emailit-grid-2">
+                <div>
+                    <h4>Status Badges</h4>
+                    <div class="emailit-flex emailit-gap-sm emailit-mb-md">
+                        <span class="emailit-status-badge emailit-status-active">Active</span>
+                        <span class="emailit-status-badge emailit-status-inactive">Inactive</span>
+                        <span class="emailit-status-badge emailit-status-pending">Pending</span>
+                        <span class="emailit-status-badge emailit-status-success">Success</span>
+                    </div>
+                </div>
+                <div>
+                    <h4>Button Groups</h4>
+                    <div class="emailit-button-group emailit-mb-md">
+                        <button class="button">Edit</button>
+                        <button class="button">Delete</button>
+                        <button class="button button-primary">Save</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="emailit-notice emailit-notice-success">
+                This is a success notice using the framework styling.
+            </div>
+            <div class="emailit-notice emailit-notice-warning">
+                This is a warning notice using the framework styling.
+            </div>
+            <div class="emailit-notice emailit-notice-error">
+                This is an error notice using the framework styling.
+            </div>
+        </div>
+
+        <!-- Date Controls Test -->
+        <div class="test-section">
+            <div class="test-title">4. Date Controls Test</div>
+            <div class="emailit-date-controls">
+                <label>Date Range:</label>
+                <input type="text" placeholder="Start Date">
+                <span>to</span>
+                <input type="text" placeholder="End Date">
+                <button class="button">Apply</button>
+            </div>
+        </div>
+
+        <!-- Table Test -->
+        <div class="test-section">
+            <div class="test-title">5. Table Container Test</div>
+            <div class="emailit-table-container">
+                <table class="widefat">
+                    <thead>
+                        <tr>
+                            <th>Email</th>
+                            <th>Status</th>
+                            <th>Created</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>user1@example.com</td>
+                            <td><span class="emailit-status-badge emailit-status-active">Active</span></td>
+                            <td>2025-06-21</td>
+                            <td>
+                                <div class="emailit-button-group">
+                                    <button class="button button-small">Edit</button>
+                                    <button class="button button-small">Delete</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>user2@example.com</td>
+                            <td><span class="emailit-status-badge emailit-status-pending">Pending</span></td>
+                            <td>2025-06-20</td>
+                            <td>
+                                <div class="emailit-button-group">
+                                    <button class="button button-small">Edit</button>
+                                    <button class="button button-small">Delete</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Modal Test -->
+        <div class="test-section">
+            <div class="test-title">6. Modal Button Test</div>
+            <button class="button button-primary" onclick="showTestModal()">Open Test Modal</button>
+            
+            <div id="test-modal" class="emailit-modal" style="display: none;">
+                <div class="emailit-modal-content">
+                    <div class="emailit-modal-header">
+                        <h2 class="emailit-modal-title">Test Modal</h2>
+                        <button class="emailit-modal-close" onclick="hideTestModal()">&times;</button>
+                    </div>
+                    <div class="emailit-modal-body">
+                        <div class="emailit-form-group">
+                            <label>Test Field</label>
+                            <input type="text" placeholder="Enter some text">
+                        </div>
+                        <div class="emailit-button-group emailit-button-group-end">
+                            <button class="button" onclick="hideTestModal()">Cancel</button>
+                            <button class="button button-primary">Save Subscriber</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid System Test -->
+        <div class="test-section">
+            <div class="test-title">7. Grid System Test</div>
+            <h4>Four Column Grid</h4>
+            <div class="emailit-grid emailit-grid-4 emailit-mb-lg">
+                <div class="emailit-stat-card">
+                    <div class="emailit-stat-value">256</div>
+                    <div class="emailit-stat-label">Opens</div>
+                </div>
+                <div class="emailit-stat-card">
+                    <div class="emailit-stat-value">89</div>
+                    <div class="emailit-stat-label">Clicks</div>
+                </div>
+                <div class="emailit-stat-card">
+                    <div class="emailit-stat-value">12</div>
+                    <div class="emailit-stat-label">Bounces</div>
+                </div>
+                <div class="emailit-stat-card">
+                    <div class="emailit-stat-value">3</div>
+                    <div class="emailit-stat-label">Unsubscribes</div>
+                </div>
+            </div>
+            
+            <h4>Two Column Grid</h4>
+            <div class="emailit-grid emailit-grid-2">
+                <div class="emailit-card">
+                    <div class="emailit-card-header">
+                        <h3 class="emailit-card-title">Left Column</h3>
+                    </div>
+                    <div class="emailit-card-body">
+                        <p>Content in the left column of a two-column grid.</p>
+                    </div>
+                </div>
+                <div class="emailit-card">
+                    <div class="emailit-card-header">
+                        <h3 class="emailit-card-title">Right Column</h3>
+                    </div>
+                    <div class="emailit-card-body">
+                        <p>Content in the right column of a two-column grid.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTestModal() {
+            document.getElementById('test-modal').style.display = 'flex';
+        }
+        
+        function hideTestModal() {
+            document.getElementById('test-modal').style.display = 'none';
+        }
+        
+        // Close modal when clicking outside
+        document.addEventListener('click', function(e) {
+            const modal = document.getElementById('test-modal');
+            if (e.target === modal) {
+                hideTestModal();
+            }
+        });
+    </script>
+</body>
+</html>

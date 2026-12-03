@@ -1,0 +1,19 @@
+.dpemail-lm-editor-preview {
+    border: 1px dashed #c3c4c7;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 12px;
+    background: #fff;
+}
+.dpemail-lm-editor-preview label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+.dpemail-lm-editor-preview input,
+.dpemail-lm-editor-preview button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+}

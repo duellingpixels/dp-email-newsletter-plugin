@@ -1,0 +1,7 @@
+.dpemail-lead-magnet-form-wrapper { max-width: 480px; }
+.dpemail-lead-magnet-form .dpemail-lm-field { margin-bottom: 14px; }
+.dpemail-lead-magnet-form label { display:block; font-weight:600; margin-bottom:4px; }
+.dpemail-lead-magnet-form input { width:100%; padding:12px 14px; border:1px solid #cbd5e1; border-radius:8px; font-size:16px; box-sizing:border-box; }
+.dpemail-lead-magnet-form .dpemail-lm-submit { padding:14px 28px; border:none; border-radius:8px; font-size:16px; font-weight:700; color:#050b1a; cursor:pointer; background:linear-gradient(167deg,#E5B84C 0%,#C9983A 100%); }
+.dpemail-lm-messages.error { color:#b32d2e; margin-top:12px; }
+.dpemail-lm-messages.success { color:#15803d; margin-top:12px; }

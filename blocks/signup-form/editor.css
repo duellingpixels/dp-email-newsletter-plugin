@@ -1,0 +1,334 @@
+/**
+ * Newsletter Signup Form Block - Editor Styles
+ * Styles for the Gutenberg block editor
+ */
+
+/* Block Editor Container */
+.emailit-signup-form-editor {
+    background: var(--dpemail-background-color, #ffffff);
+    border: var(--dpemail-border-width, 1px) solid var(--dpemail-border-color, #dddddd);
+    border-radius: var(--dpemail-border-radius, 4px);
+    padding: var(--dpemail-padding, 20px);
+    box-shadow: var(--dpemail-shadow, 0 2px 10px rgba(0,0,0,0.1));
+    color: var(--dpemail-text-color, #333333);
+    font-size: var(--dpemail-font-size, 16px);
+    margin: 20px 0;
+    position: relative;
+}
+
+.emailit-signup-form-editor::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 2px dashed #007cba;
+    border-radius: var(--dpemail-border-radius, 4px);
+    opacity: 0.3;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.emailit-signup-form-editor:hover::before {
+    opacity: 0.6;
+}
+
+/* Form Preview */
+.emailit-form-preview {
+    position: relative;
+    z-index: 2;
+}
+
+/* Title and Description Editing */
+.emailit-form-title.rich-text {
+    margin: 0 0 15px 0;
+    font-size: 1.5em;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.emailit-form-title.rich-text:empty::before {
+    content: attr(placeholder);
+    color: #999;
+    font-style: italic;
+}
+
+.emailit-form-description.rich-text {
+    margin: 0 0 20px 0;
+    line-height: 1.5;
+    opacity: 0.8;
+}
+
+.emailit-form-description.rich-text:empty::before {
+    content: attr(placeholder);
+    color: #999;
+    font-style: italic;
+}
+
+/* Field Groups in Editor */
+.emailit-form-fields {
+    margin-bottom: 20px;
+}
+
+.emailit-field-group {
+    margin-bottom: var(--dpemail-field-spacing, 15px);
+    opacity: 0.8;
+}
+
+.emailit-field-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    font-size: 0.9em;
+}
+
+.emailit-field-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid var(--dpemail-border-color, #dddddd);
+    border-radius: var(--dpemail-border-radius, 4px);
+    font-size: var(--dpemail-font-size, 16px);
+    background-color: #f8f9fa;
+    color: #6c757d;
+    cursor: not-allowed;
+}
+
+.emailit-field-group input:disabled {
+    opacity: 0.7;
+}
+
+/* Checkbox Fields in Editor */
+.emailit-field-privacy,
+.emailit-field-terms {
+    opacity: 0.9;
+}
+
+.emailit-checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: default;
+}
+
+.emailit-checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    margin: 0;
+    cursor: not-allowed;
+}
+
+.emailit-checkbox-label span {
+    flex: 1;
+    font-size: 0.9em;
+}
+
+.required {
+    color: #d63638;
+    margin-left: 2px;
+}
+
+/* Layout Variations in Editor */
+.emailit-layout-inline .emailit-form-fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.emailit-layout-inline .emailit-field-group {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 0;
+}
+
+.emailit-layout-inline .emailit-field-privacy,
+.emailit-layout-inline .emailit-field-terms {
+    flex-basis: 100%;
+}
+
+.emailit-layout-grid .emailit-form-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--dpemail-field-spacing, 15px);
+}
+
+.emailit-layout-grid .emailit-field-privacy,
+.emailit-layout-grid .emailit-field-terms {
+    grid-column: 1 / -1;
+}
+
+/* Submit Button in Editor */
+.emailit-form-actions {
+    margin-bottom: 15px;
+}
+
+.emailit-submit-btn {
+    background-color: var(--dpemail-primary-color, #007cba);
+    color: #ffffff;
+    border: none;
+    border-radius: var(--dpemail-border-radius, 4px);
+    padding: 15px 30px;
+    font-size: var(--dpemail-font-size, 16px);
+    font-weight: 600;
+    cursor: not-allowed;
+    width: 100%;
+    opacity: 0.8;
+    position: relative;
+}
+
+.emailit-submit-btn::after {
+    content: '🚫';
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    font-size: 0.8em;
+}
+
+/* Compliance Notice in Editor */
+.emailit-compliance-notice {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: rgba(0, 124, 186, 0.1);
+    border-left: 3px solid var(--dpemail-primary-color, #007cba);
+    border-radius: 0 4px 4px 0;
+}
+
+.emailit-compliance-notice small {
+    color: var(--dpemail-primary-color, #007cba);
+    font-weight: 500;
+}
+
+/* Inspector Controls Styling */
+.emailit-tab-panel .components-tab-panel__tabs {
+    display: flex;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.emailit-tab-panel .components-tab-panel__tabs-item {
+    flex: 1;
+    text-align: center;
+    padding: 12px 8px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    color: #666;
+    transition: all 0.2s ease;
+}
+
+.emailit-tab-panel .components-tab-panel__tabs-item:hover {
+    color: #007cba;
+    background-color: #f0f8ff;
+}
+
+.emailit-tab-panel .components-tab-panel__tabs-item.active-tab {
+    color: #007cba;
+    border-bottom: 2px solid #007cba;
+    background-color: #f0f8ff;
+}
+
+/* Color Palette Adjustments */
+.components-color-palette {
+    margin-top: 8px;
+}
+
+.components-color-palette__item {
+    margin-right: 8px;
+    margin-bottom: 8px;
+}
+
+/* Field Configuration */
+.components-checkbox-control {
+    margin-bottom: 12px;
+}
+
+.components-checkbox-control:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsive Preview in Editor */
+@media (max-width: 768px) {
+    .emailit-layout-inline .emailit-form-fields {
+        flex-direction: column;
+    }
+    
+    .emailit-layout-inline .emailit-field-group {
+        flex: none;
+    }
+    
+    .emailit-layout-grid .emailit-form-fields {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Block Validation States */
+.emailit-signup-form-editor.has-validation-errors {
+    border-color: #d63638;
+}
+
+.emailit-signup-form-editor.has-validation-errors::before {
+    border-color: #d63638;
+}
+
+/* Empty State */
+.emailit-signup-form-editor.is-empty {
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.emailit-empty-state {
+    text-align: center;
+    color: #666;
+}
+
+.emailit-empty-state h3 {
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.emailit-empty-state p {
+    margin: 0;
+    font-style: italic;
+}
+
+/* Loading State in Editor */
+.emailit-signup-form-editor.is-loading {
+    position: relative;
+    pointer-events: none;
+}
+
+.emailit-signup-form-editor.is-loading::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+/* High Contrast Support */
+@media (prefers-contrast: high) {
+    .emailit-signup-form-editor::before {
+        border-width: 3px;
+        opacity: 0.8;
+    }
+    
+    .emailit-field-group input {
+        border-width: 2px;
+    }
+    
+    .emailit-submit-btn {
+        border: 2px solid transparent;
+    }
+}

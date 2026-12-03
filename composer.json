@@ -1,0 +1,59 @@
+{
+    "name": "duellingpixels/dp-email-newsletter",
+    "description": "Email Newsletters by Duelling Pixels",
+    "type": "wordpress-plugin",
+    "autoload": {
+        "psr-4": {
+            "DpemailWP\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "composer/installers": "^2.0",
+        "pelago/emogrifier": "^7.0",
+        "woocommerce/action-scheduler": "^3.8"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0",
+        "wp-coding-standards/wpcs": "^3.0",
+        "automattic/vipwpcs": "^3.0",
+        "phpcompatibility/phpcompatibility-wp": "*",
+        "phpstan/phpstan": "^1.12",
+        "szepeviktor/phpstan-wordpress": "^1.3",
+        "rector/rector": "^1.2",
+        "friendsofphp/php-cs-fixer": "^3.64",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+        "brain/monkey": "^2.6"
+    },
+    "scripts": {
+        "test": "phpunit",
+        "phpcs": "phpcs --standard=phpcs.xml",
+        "phpstan": "phpstan analyse --memory-limit=1G",
+        "phpstan:baseline": "phpstan analyse --generate-baseline --memory-limit=1G",
+        "rector": "rector process --dry-run",
+        "rector:fix": "rector process",
+        "cs": "php-cs-fixer fix --dry-run --diff",
+        "cs:fix": "php-cs-fixer fix",
+        "lint": [
+            "@phpstan",
+            "@cs",
+            "@rector"
+        ]
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        },
+        "platform": {
+            "php": "8.2.99"
+        }
+    },
+    "extra": {
+        "installer-paths": {
+            "vendor/{$vendor}/{$name}/": [
+                "woocommerce/action-scheduler"
+            ]
+        }
+    }
+}

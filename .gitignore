@@ -1,0 +1,10 @@
+/node_modules/
+.DS_Store
+*.log
+/tests/coverage/
+.phpunit.result.cache
+.php-cs-fixer.cache
+/dist/
+/playwright-report/
+/test-results/
+*.zip

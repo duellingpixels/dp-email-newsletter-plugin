@@ -1,0 +1,33 @@
+# Exclude folders
+/.git/
+/.github/
+/node_modules/
+/tests/
+/dist/
+
+# Dev and config files
+.gitignore
+.gitattributes
+.distignore
+phpunit.xml
+phpcs.xml
+playwright.config.ts
+package.json
+package-lock.json
+composer.json
+composer.lock
+build.sh
+README.md
+phpstan.neon
+phpstan.neon.dist
+phpstan-baseline.neon
+rector.php
+.php-cs-fixer.dist.php
+.php-cs-fixer.php
+.php-cs-fixer.cache
+
+# Misc
+*.log
+*.map
+.DS_Store
+/dp-email-newsletter.zip

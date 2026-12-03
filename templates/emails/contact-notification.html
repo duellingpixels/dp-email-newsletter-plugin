@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Contact Form Submission</title>
+</head>
+<body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:#333;margin:0;padding:0;background-color:#f4f4f4;">
+    <div style="max-width:600px;margin:40px auto;background-color:#ffffff;border-radius:8px;overflow:hidden;box-shadow:0 2px 4px rgba(0,0,0,0.1);">
+
+        {{header}}
+
+        <div style="padding:30px;">
+            <h2 style="margin-top:0;color:#333;font-size:18px;">Contact Details</h2>
+
+            <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
+                <tr>
+                    <td style="padding:10px;border-bottom:1px solid #e9ecef;font-weight:600;width:30%;">Name:</td>
+                    <td style="padding:10px;border-bottom:1px solid #e9ecef;">{{first_name}} {{last_name}}</td>
+                </tr>
+                <tr>
+                    <td style="padding:10px;border-bottom:1px solid #e9ecef;font-weight:600;">Email:</td>
+                    <td style="padding:10px;border-bottom:1px solid #e9ecef;"><a href="mailto:{{email_attr}}" style="color:#0073aa;">{{email}}</a></td>
+                </tr>
+                {{phone_row}}
+                {{company_row}}
+                {{custom_fields_rows}}
+                {{source_rows}}
+                <tr>
+                    <td style="padding:10px;border-bottom:1px solid #e9ecef;font-weight:600;">Subject:</td>
+                    <td style="padding:10px;border-bottom:1px solid #e9ecef;">{{subject}}</td>
+                </tr>
+                <tr>
+                    <td style="padding:10px;border-bottom:1px solid #e9ecef;font-weight:600;">Newsletter:</td>
+                    <td style="padding:10px;border-bottom:1px solid #e9ecef;">{{subscribed}}</td>
+                </tr>
+            </table>
+
+            <h3 style="color:#333;margin-bottom:10px;font-size:15px;">Message</h3>
+            <div style="background-color:#f8f9fa;padding:20px;border-radius:6px;border-left:4px solid #0073aa;">
+                {{message}}
+            </div>
+
+            <div style="margin-top:30px;padding-top:20px;border-top:1px solid #e9ecef;text-align:center;">
+                <a href="{{site_url}}/wp-admin/admin.php?page=dpemail-contact-forms&id={{submission_id}}"
+                   style="display:inline-block;background-color:#0073aa;color:#ffffff;text-decoration:none;padding:12px 30px;border-radius:6px;font-weight:600;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+                    View in Dashboard
+                </a>
+            </div>
+        </div>
+
+        {{footer}}
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,405 @@
+/**
+ * EmailitWP Analytics Dashboard Styles
+ * Chart-specific and analytics-specific styles not covered by admin-common.css
+ */
+
+/* =============================================================================
+   ANALYTICS TABS
+   ============================================================================= */
+
+.analytics-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--dpemail-border);
+    background: var(--dpemail-bg-light);
+}
+
+.tab-button {
+    background: none;
+    border: none;
+    padding: var(--dpemail-spacing-md) var(--dpemail-spacing-lg);
+    cursor: pointer;
+    font-size: var(--dpemail-font-size-md);
+    font-weight: 600;
+    color: var(--dpemail-text-muted);
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.tab-button:hover {
+    background: var(--dpemail-bg-white);
+    color: var(--dpemail-primary);
+}
+
+.tab-button.active {
+    background: var(--dpemail-bg-white);
+    color: var(--dpemail-primary);
+    border-bottom-color: var(--dpemail-primary);
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* =============================================================================
+   TOP CONTENT LIST
+   ============================================================================= */
+
+.content-item {
+    display: flex;
+    align-items: center;
+    padding: var(--dpemail-spacing-md);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-md);
+    margin-bottom: var(--dpemail-spacing-sm);
+    background: var(--dpemail-bg-lighter);
+}
+
+.content-rank {
+    background: var(--dpemail-primary);
+    color: #fff;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    margin-right: var(--dpemail-spacing-md);
+    flex-shrink: 0;
+}
+
+.content-details {
+    flex: 1;
+}
+
+.content-subject {
+    font-weight: 600;
+    color: var(--dpemail-text);
+    margin-bottom: var(--dpemail-spacing-xs);
+    line-height: 1.3;
+}
+
+.content-metrics {
+    display: flex;
+    gap: var(--dpemail-spacing-md);
+}
+
+.content-metrics .metric {
+    font-size: var(--dpemail-font-size-xs);
+    color: var(--dpemail-text-muted);
+    background: var(--dpemail-bg-white);
+    padding: 2px var(--dpemail-spacing-sm);
+    border-radius: var(--dpemail-radius-sm);
+}
+
+
+
+/* =============================================================================
+   PERFORMANCE ANALYTICS
+   ============================================================================= */
+
+.performance-comparison {
+    background: var(--dpemail-bg-lighter);
+    padding: var(--dpemail-spacing-lg);
+    border-radius: var(--dpemail-radius-md);
+    margin-bottom: var(--dpemail-spacing-lg);
+}
+
+.metric-comparison h5 {
+    margin: 0 0 var(--dpemail-spacing-md) 0;
+    color: var(--dpemail-text);
+    font-size: var(--dpemail-font-size-lg);
+}
+
+.recommendations {
+    background: #e8f4f8;
+    padding: var(--dpemail-spacing-lg);
+    border-radius: var(--dpemail-radius-md);
+    border-left: 4px solid var(--dpemail-primary);
+}
+
+.recommendations h5 {
+    margin: 0 0 var(--dpemail-spacing-md) 0;
+    color: var(--dpemail-text);
+    font-size: var(--dpemail-font-size-lg);
+}
+
+.recommendations ul {
+    margin: 0;
+    padding-left: var(--dpemail-spacing-lg);
+}
+
+.recommendations li {
+    margin-bottom: var(--dpemail-spacing-sm);
+    color: var(--dpemail-text);
+    line-height: 1.5;
+}
+
+/* =============================================================================
+   CHART SPECIFIC STYLES
+   ============================================================================= */
+
+/* Chart containers */
+.dpemail-card-body canvas {
+    max-height: 300px;
+    width: 100% !important;
+    height: auto !important;
+}
+
+#performance-comparison-chart-container {
+    height: 300px;
+    position: relative;
+}
+
+.chart-section {
+    margin-bottom: var(--dpemail-spacing-xl);
+}
+
+.chart-section h4 {
+    margin: 0 0 var(--dpemail-spacing-md) 0;
+    color: var(--dpemail-text);
+    font-size: var(--dpemail-font-size-lg);
+    border-bottom: 1px solid var(--dpemail-border);
+    padding-bottom: var(--dpemail-spacing-sm);
+}
+
+/* Chart container wrapper */
+.chart-container {
+    position: relative;
+    height: 350px;
+    width: 100%;
+    margin-top: var(--dpemail-spacing-md);
+}
+
+/* Specific chart containers with fixed heights */
+.chart-section canvas {
+    max-height: 350px !important;
+    height: 350px !important;
+    width: 100% !important;
+}
+
+#subscriber-growth-chart-tab,
+#engagement-distribution-chart-tab {
+    max-height: 350px !important;
+    height: 350px !important;
+    width: 100% !important;
+}
+
+.chart-container canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+}
+
+/* Analytics subscriber tab styling */
+.subscriber-analytics {
+    padding: var(--dpemail-spacing-lg);
+}
+
+.subscriber-analytics .chart-section {
+    background: var(--dpemail-bg-white);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-lg);
+    padding: var(--dpemail-spacing-lg);
+    margin-bottom: var(--dpemail-spacing-lg);
+    box-shadow: var(--dpemail-shadow-sm);
+}
+
+.subscriber-analytics .engagement-section {
+    background: var(--dpemail-bg-white);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-lg);
+    padding: var(--dpemail-spacing-lg);
+    margin-bottom: var(--dpemail-spacing-lg);
+    box-shadow: var(--dpemail-shadow-sm);
+}
+
+.engagement-section {
+    margin-bottom: var(--dpemail-spacing-xl);
+}
+
+/* Chart responsiveness */
+.chart-responsive {
+    position: relative;
+    height: 0;
+    padding-bottom: 60%;
+}
+
+.chart-responsive canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* =============================================================================
+   RESPONSIVE DESIGN
+   ============================================================================= */
+
+@media (max-width: 768px) {
+    .analytics-tabs {
+        flex-direction: column;
+    }
+    
+    .tab-button {
+        text-align: left;
+        border-bottom: 1px solid var(--dpemail-border);
+        border-right: none;
+    }
+    
+    .tab-button.active {
+        border-bottom: 1px solid var(--dpemail-border);
+        border-left: 3px solid var(--dpemail-primary);
+    }
+    
+    .content-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .content-rank {
+        margin-right: 0;
+        margin-bottom: var(--dpemail-spacing-sm);
+    }
+    
+    .content-metrics {
+        justify-content: center;
+    }
+    
+    .dpemail-card-body canvas {
+        max-height: 250px;
+    }
+    
+    /* Mobile chart height adjustments */
+    .chart-container {
+        height: 280px;
+    }
+    
+    .chart-section canvas,
+    #subscriber-growth-chart-tab,
+    #engagement-distribution-chart-tab {
+        max-height: 280px !important;
+        height: 280px !important;
+    }
+    
+    .subscriber-analytics .chart-section,
+    .subscriber-analytics .engagement-section {
+        padding: var(--dpemail-spacing-md);
+        margin-bottom: var(--dpemail-spacing-md);
+    }
+    
+    .subscriber-analytics {
+        padding: var(--dpemail-spacing-md);
+    }
+}
+
+/* =============================================================================
+   WORDPRESS ADMIN COMPATIBILITY
+   ============================================================================= */
+
+/* Table Styles for Analytics */
+.wp-list-table.dpemail-analytics-table th {
+    background: var(--dpemail-bg-light);
+    font-weight: 600;
+}
+
+.wp-list-table.dpemail-analytics-table .metric-positive {
+    color: var(--dpemail-success);
+    font-weight: 600;
+}
+
+.wp-list-table.dpemail-analytics-table .metric-negative {
+    color: var(--dpemail-error);
+    font-weight: 600;
+}
+
+.wp-list-table.dpemail-analytics-table .metric-neutral {
+    color: var(--dpemail-text-muted);
+}
+
+/* =============================================================================
+   ANIMATION CLASSES
+   ============================================================================= */
+
+.fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-in {
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(-20px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* =============================================================================
+   TOOLTIP STYLES
+   ============================================================================= */
+
+.dpemail-tooltip {
+    position: relative;
+    cursor: help;
+}
+
+.dpemail-tooltip::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--dpemail-text);
+    color: #fff;
+    padding: var(--dpemail-spacing-sm) var(--dpemail-spacing-md);
+    border-radius: var(--dpemail-radius-md);
+    font-size: var(--dpemail-font-size-xs);
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+    z-index: 1000;
+}
+
+.dpemail-tooltip:hover::after {
+    opacity: 1;
+}
+
+/* =============================================================================
+   PRINT STYLES
+   ============================================================================= */
+
+@media print {
+    .dpemail-date-controls,
+    .analytics-tabs,
+    .tab-button {
+        display: none !important;
+    }
+    
+    .tab-content {
+        display: block !important;
+    }
+    
+    .dpemail-card {
+        break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+    
+    .dpemail-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

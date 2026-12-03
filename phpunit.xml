@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit
+  colors="true"
+  bootstrap="tests/bootstrap.php"
+  failOnRisky="true"
+  failOnWarning="true"
+  >
+  <testsuites>
+    <testsuite name="Unit">
+      <directory suffix="Test.php">tests/Unit</directory>
+    </testsuite>
+    <testsuite name="Integration">
+      <directory suffix="Test.php">tests/Integration</directory>
+    </testsuite>
+  </testsuites>
+  <php>
+    <!-- Optionally point to the WordPress tests library -->
+    <!-- export WP_TESTS_DIR=/path/to/wordpress-tests-lib -->
+    <env name="WP_TESTS_DIR" value="${WP_TESTS_DIR}"/>
+  </php>
+</phpunit>

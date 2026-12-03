@@ -1,0 +1,411 @@
+/**
+ * Newsletter Audience & Sending Pane Styles
+ * Modern styling for the newsletter audience selection interface
+ */
+
+/* =============================================================================
+   PLUGIN SIDEBAR INTEGRATION
+   ============================================================================= */
+
+/* Target the specific plugin sidebar for newsletter audience */
+.interface-complementary-area[aria-label*="Audience"] .components-panel,
+.edit-post-sidebar .components-panel__body:has(.dpemail-audience-selection) {
+    background: #fff;
+}
+
+/* Main audience pane styling within plugin sidebar */
+.dpemail-audience-pane {
+    padding: 0;
+    background: transparent;
+}
+
+/* Override WordPress panel styling for better integration */
+.dpemail-audience-pane .components-panel {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    margin: 0;
+}
+
+.dpemail-audience-pane .components-panel__header {
+    background: transparent;
+    border-bottom: 1px solid #e2e4e7;
+    padding: 16px;
+    margin: 0;
+}
+
+.dpemail-audience-pane .components-panel__body {
+    border-bottom: 1px solid #e2e4e7;
+    background: #fff;
+    margin: 0;
+}
+
+.dpemail-audience-pane .components-panel__body:last-child {
+    border-bottom: none;
+}
+
+/* Plugin sidebar specific styling */
+.interface-complementary-area[aria-label*="Audience"] {
+    background: #fff;
+}
+
+.interface-complementary-area[aria-label*="Audience"] .components-panel__body {
+    padding: 16px;
+}
+
+/* =============================================================================
+   AUDIENCE SELECTION STYLES
+   ============================================================================= */
+
+.dpemail-audience-selection .components-radio-control {
+    margin-bottom: 0;
+}
+
+.dpemail-audience-selection .components-radio-control__option {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 4px;
+    padding: 8px 4px 8px 8px;
+    border-radius: 4px;
+    transition: background-color 0.15s ease;
+}
+
+.dpemail-audience-selection .components-radio-control__option:hover {
+    background-color: #f8f9fa;
+}
+
+.dpemail-audience-selection .components-radio-control__option input[type="radio"] {
+    margin: 3px 8px 0 0;
+    flex-shrink: 0;
+}
+
+.dpemail-audience-selection .components-radio-control__option-label {
+    font-size: 13px;
+    line-height: 1.4;
+    color: #1e1e1e;
+    cursor: pointer;
+}
+
+/* Checkbox control styles for audience selection */
+.dpemail-audience-selection .components-checkbox-control {
+    margin-bottom: 8px;
+    padding: 8px;
+    border-radius: 4px;
+    transition: background-color 0.15s ease;
+}
+
+.dpemail-audience-selection .components-checkbox-control:hover {
+    background-color: #f8f9fa;
+}
+
+.dpemail-audience-selection .components-checkbox-control__label {
+    font-size: 13px;
+    line-height: 1.4;
+    color: #1e1e1e;
+    margin-left: 8px;
+}
+
+/* =============================================================================
+   TAGS SELECTION STYLES
+   ============================================================================= */
+
+.dpemail-tags-selection {
+    width: 100%;
+    margin-top: 16px;
+}
+
+.dpemail-tags-selection h4 {
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e1e1e;
+    border-bottom: 1px solid #e2e4e7;
+    padding-bottom: 8px;
+}
+
+.dpemail-tags-selection .components-checkbox-control {
+    margin-bottom: 8px;
+    padding: 6px 8px;
+    border-radius: 3px;
+    transition: background-color 0.15s ease;
+}
+
+.dpemail-tags-selection .components-checkbox-control:hover {
+    background-color: #f8f9fa;
+}
+
+.dpemail-tags-selection .components-checkbox-control__label {
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+/* =============================================================================
+   SEGMENTS SELECTION STYLES
+   ============================================================================= */
+
+.dpemail-segments-selection {
+    width: 100%;
+    margin-top: 16px;
+}
+
+.dpemail-segments-selection h4 {
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e1e1e;
+    border-bottom: 1px solid #e2e4e7;
+    padding-bottom: 8px;
+}
+
+.dpemail-segments-selection .components-checkbox-control {
+    margin-bottom: 12px;
+    padding: 8px;
+    border: 1px solid #e2e4e7;
+    border-radius: 4px;
+    background: #fafafa;
+}
+
+.dpemail-segments-selection .components-checkbox-control__label {
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #1e1e1e;
+}
+
+.dpemail-segments-selection .components-checkbox-control .components-checkbox-control__help {
+    font-size: 12px;
+    color: #757575;
+    margin-top: 4px;
+    font-style: italic;
+}
+
+/* =============================================================================
+   SUBSCRIBERS SELECTION STYLES
+   ============================================================================= */
+
+.dpemail-subscribers-selection {
+    width: 100%;
+    margin-top: 16px;
+}
+
+.dpemail-subscribers-selection h4 {
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e1e1e;
+    border-bottom: 1px solid #e2e4e7;
+    padding-bottom: 8px;
+}
+
+.dpemail-subscribers-selection .components-search-control {
+    margin-bottom: 12px;
+}
+
+.dpemail-subscribers-list {
+    border: 1px solid #e2e4e7;
+    border-radius: 4px;
+    background: #fafafa;
+    padding: 8px;
+}
+
+.dpemail-subscribers-list .components-checkbox-control {
+    margin-bottom: 6px;
+    padding: 4px 6px;
+    border-radius: 3px;
+    background: #fff;
+    border: 1px solid #e2e4e7;
+    font-size: 12px;
+}
+
+.dpemail-subscribers-list .components-checkbox-control__label {
+    font-size: 12px;
+    line-height: 1.3;
+    font-family: 'SFMono-Regular', Consolas, 'Roboto Mono', monospace;
+}
+
+/* =============================================================================
+   CUSTOM LIST STYLES
+   ============================================================================= */
+
+.dpemail-audience-pane .components-textarea-control__input {
+    font-family: 'SFMono-Regular', Consolas, 'Roboto Mono', monospace;
+    font-size: 12px;
+    line-height: 1.4;
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* =============================================================================
+   DATETIME PICKER STYLES
+   ============================================================================= */
+
+.dpemail-datetime-picker {
+    width: 100%;
+}
+
+.dpemail-datetime-picker input[type="datetime-local"] {
+    border: 1px solid #8c8f94;
+    border-radius: 2px;
+    font-size: 13px;
+    line-height: 2.15384615;
+    color: #32373c;
+    background-color: #fff;
+    transition: border-color 0.15s ease;
+}
+
+.dpemail-datetime-picker input[type="datetime-local"]:focus {
+    border-color: #007cba;
+    box-shadow: 0 0 0 1px #007cba;
+    outline: none;
+}
+
+/* =============================================================================
+   LOADING OVERLAY
+   ============================================================================= */
+
+.dpemail-loading-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    z-index: 10;
+    border-radius: 2px;
+}
+
+.dpemail-loading-overlay .components-spinner {
+    margin-bottom: 8px;
+}
+
+.dpemail-loading-overlay span {
+    font-size: 13px;
+    color: #757575;
+}
+
+/* =============================================================================
+   PANEL ROW STYLES
+   ============================================================================= */
+
+.dpemail-audience-pane .components-panel__row {
+    display: block;
+}
+
+.dpemail-audience-pane .components-panel__row:not(:last-child) {
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+}
+
+/* =============================================================================
+   NOTICE STYLES
+   ============================================================================= */
+
+.dpemail-audience-pane .components-notice {
+    margin: 0 0 16px 0;
+}
+
+.dpemail-audience-pane .components-notice.is-error {
+    border-left-color: #d63638;
+}
+
+.dpemail-audience-pane .components-notice.is-success {
+    border-left-color: #00a32a;
+}
+
+/* =============================================================================
+   BUTTON STYLES
+   ============================================================================= */
+
+.dpemail-audience-pane .components-button.is-secondary {
+    border-color: #007cba;
+    color: #007cba;
+}
+
+.dpemail-audience-pane .components-button.is-secondary:hover {
+    border-color: #005a87;
+    color: #005a87;
+}
+
+/* =============================================================================
+   RESPONSIVE DESIGN
+   ============================================================================= */
+
+@media (max-width: 782px) {
+    .dpemail-audience-pane {
+        margin-left: -20px;
+        margin-right: -20px;
+        border-left: none;
+        border-right: none;
+        border-radius: 0;
+    }
+    
+    .dpemail-subscribers-list .components-checkbox-control__label {
+        font-size: 11px;
+        word-break: break-all;
+    }
+    
+    .dpemail-audience-selection .components-radio-control__option-label {
+        font-size: 12px;
+    }
+}
+
+/* =============================================================================
+   INTEGRATION WITH WORDPRESS EDITOR
+   ============================================================================= */
+
+/* Plugin sidebar icon styling */
+.components-button[aria-label*="Audience"] .dashicon,
+.components-button[aria-label*="Audience"] .components-button__icon {
+    color: #1e1e1e;
+}
+
+/* Active state for the plugin sidebar menu item */
+.components-button[aria-label*="Audience"][aria-pressed="true"] {
+    background: #007cba;
+    color: #fff;
+}
+
+.components-button[aria-label*="Audience"][aria-pressed="true"] .dashicon,
+.components-button[aria-label*="Audience"][aria-pressed="true"] .components-button__icon {
+    color: #fff;
+}
+
+/* Ensure proper spacing in plugin sidebar */
+.interface-complementary-area[aria-label*="Audience"] .dpemail-audience-pane {
+    height: 100%;
+    overflow-y: auto;
+}
+
+/* Style plugin sidebar header */
+.interface-complementary-area[aria-label*="Audience"] .interface-complementary-area-header {
+    border-bottom: 1px solid #e2e4e7;
+}
+
+/* Fix for plugin sidebar content area */
+.interface-complementary-area[aria-label*="Audience"] .interface-complementary-area__fill {
+    display: flex;
+    flex-direction: column;
+}
+
+/* =============================================================================
+   ACCESSIBILITY IMPROVEMENTS
+   ============================================================================= */
+
+.dpemail-audience-pane .components-checkbox-control:focus-within,
+.dpemail-audience-pane .components-radio-control__option:focus-within {
+    outline: 2px solid #007cba;
+    outline-offset: 2px;
+}
+
+.dpemail-audience-pane .screen-reader-text {
+    clip: rect(1px, 1px, 1px, 1px);
+    position: absolute !important;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+}

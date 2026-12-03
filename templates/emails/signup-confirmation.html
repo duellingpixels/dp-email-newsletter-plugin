@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+</head>
+<body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;color:#333;margin:0;padding:0;background-color:#f4f4f4;">
+    <div style="max-width:600px;margin:40px auto;background-color:#ffffff;border-radius:8px;overflow:hidden;box-shadow:0 2px 4px rgba(0,0,0,0.1);">
+
+        {{header}}
+
+        <div style="padding:40px 30px;">
+            <p style="margin:0 0 20px;font-size:16px;">Hi {{first_name}},</p>
+
+            <p style="margin:0 0 20px;font-size:16px;">Thank you for subscribing to our newsletter. To complete your subscription, please confirm your email address by clicking the button below:</p>
+
+            <div style="text-align:center;margin:30px 0;">
+                <a href="{{confirmation_url}}" style="display:inline-block;background-color:#0073aa;color:#ffffff;text-decoration:none;padding:15px 30px;border-radius:5px;font-weight:600;font-size:16px;">{{button_text}}</a>
+            </div>
+
+            <p style="margin:0 0 20px;font-size:16px;">This confirmation helps us ensure that you want to receive our emails and that your email address is correct.</p>
+
+            <div style="margin-top:30px;padding-top:20px;border-top:1px solid #e9ecef;">
+                <p style="margin:0 0 8px;font-size:14px;color:#555;"><strong>Having trouble with the button?</strong></p>
+                <p style="margin:0 0 8px;font-size:14px;color:#555;">Copy and paste this link into your browser:</p>
+                <p style="margin:0;font-size:13px;color:#0073aa;word-break:break-all;">{{confirmation_url}}</p>
+            </div>
+        </div>
+
+        <div style="padding:20px 30px;background-color:#f8f9fa;border-top:1px solid #e9ecef;text-align:center;font-size:13px;color:#888;">
+            <p style="margin:0;">If you did not request this subscription, you can safely ignore this email.</p>
+        </div>
+
+        {{footer}}
+
+    </div>
+</body>
+</html>

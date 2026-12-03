@@ -1,0 +1,873 @@
+/**
+ * EmailitWP Admin Common Styles
+ * Unified styling framework for consistent admin interface
+ */
+
+/* =============================================================================
+   DESIGN SYSTEM VARIABLES
+   ============================================================================= */
+
+:root {
+    /* Colors */
+    --dpemail-primary: #0073aa;
+    --dpemail-primary-dark: #005a87;
+    --dpemail-secondary: #646970;
+    --dpemail-text: #1d2327;
+    --dpemail-text-muted: #646970;
+    --dpemail-text-light: #8c8f94;
+    
+    /* Backgrounds */
+    --dpemail-bg-white: #ffffff;
+    --dpemail-bg-light: #f6f7f7;
+    --dpemail-bg-lighter: #f9f9f9;
+    
+    /* Borders */
+    --dpemail-border: #c3c4c7;
+    --dpemail-border-light: #dcdcde;
+    --dpemail-border-lighter: #e1e1e1;
+    
+    /* Status Colors */
+    --dpemail-success: #00a32a;
+    --dpemail-warning: #dba617;
+    --dpemail-error: #d63638;
+    --dpemail-info: #2271b1;
+    
+    /* Spacing */
+    --dpemail-spacing-xs: 5px;
+    --dpemail-spacing-sm: 10px;
+    --dpemail-spacing-md: 15px;
+    --dpemail-spacing-lg: 20px;
+    --dpemail-spacing-xl: 30px;
+    
+    /* Border Radius */
+    --dpemail-radius-sm: 3px;
+    --dpemail-radius-md: 4px;
+    --dpemail-radius-lg: 8px;
+    
+    /* Shadows */
+    --dpemail-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --dpemail-shadow-md: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --dpemail-shadow-lg: 0 4px 8px rgba(0, 0, 0, 0.15);
+    --dpemail-shadow-xl: 0 4px 12px rgba(0, 0, 0, 0.15);
+    
+    /* Typography */
+    --dpemail-font-size-xs: 12px;
+    --dpemail-font-size-sm: 13px;
+    --dpemail-font-size-md: 14px;
+    --dpemail-font-size-lg: 16px;
+    --dpemail-font-size-xl: 18px;
+    --dpemail-font-size-2xl: 24px;
+    --dpemail-font-size-3xl: 36px;
+}
+
+/* =============================================================================
+   BASE LAYOUT COMPONENTS
+   ============================================================================= */
+
+/* Main Container */
+.dpemail-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dpemail-container-full {
+    width: 100%;
+}
+
+/* Page Header */
+.dpemail-page-header {
+    margin-bottom: var(--dpemail-spacing-lg);
+}
+
+.dpemail-page-title {
+    color: var(--dpemail-text);
+    margin-bottom: var(--dpemail-spacing-lg);
+    font-size: var(--dpemail-font-size-2xl);
+    font-weight: 600;
+}
+
+.dpemail-page-subtitle {
+    color: var(--dpemail-text-muted);
+    margin-bottom: var(--dpemail-spacing-md);
+    font-size: var(--dpemail-font-size-lg);
+}
+
+/* =============================================================================
+   CARD SYSTEM
+   ============================================================================= */
+
+/* Base Card */
+.dpemail-card {
+    background: var(--dpemail-bg-white);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-md);
+    box-shadow: var(--dpemail-shadow-sm);
+    margin-bottom: var(--dpemail-spacing-lg);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dpemail-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--dpemail-shadow-lg);
+}
+
+.dpemail-card-header {
+    padding: var(--dpemail-spacing-lg);
+    border-bottom: 1px solid var(--dpemail-border-light);
+    background: var(--dpemail-bg-light);
+    border-radius: var(--dpemail-radius-md) var(--dpemail-radius-md) 0 0;
+}
+
+.dpemail-card-title {
+    margin: 0;
+    color: var(--dpemail-text);
+    font-size: var(--dpemail-font-size-lg);
+    font-weight: 600;
+}
+
+.dpemail-card-body {
+    padding: var(--dpemail-spacing-lg);
+}
+
+.dpemail-card-footer {
+    padding: var(--dpemail-spacing-lg);
+    border-top: 1px solid var(--dpemail-border-light);
+    background: var(--dpemail-bg-light);
+    border-radius: 0 0 var(--dpemail-radius-md) var(--dpemail-radius-md);
+}
+
+/* Stat Cards */
+.dpemail-stat-card {
+    background: var(--dpemail-bg-white);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-lg);
+    padding: var(--dpemail-spacing-lg);
+    text-align: center;
+    box-shadow: var(--dpemail-shadow-md);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dpemail-stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--dpemail-shadow-lg);
+}
+
+.dpemail-stat-value {
+    font-size: var(--dpemail-font-size-3xl);
+    font-weight: 700;
+    color: var(--dpemail-primary);
+    line-height: 1.2;
+    margin-bottom: var(--dpemail-spacing-xs);
+}
+
+.dpemail-stat-label {
+    color: var(--dpemail-text-muted);
+    font-size: var(--dpemail-font-size-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.dpemail-stat-change {
+    font-size: var(--dpemail-font-size-xs);
+    color: var(--dpemail-text-muted);
+    margin-top: var(--dpemail-spacing-xs);
+}
+
+.dpemail-stat-change.positive {
+    color: var(--dpemail-success);
+}
+
+.dpemail-stat-change.negative {
+    color: var(--dpemail-error);
+}
+
+/* =============================================================================
+   GRID SYSTEM
+   ============================================================================= */
+
+.dpemail-grid {
+    display: grid;
+    gap: var(--dpemail-spacing-lg);
+    margin-bottom: var(--dpemail-spacing-lg);
+}
+
+.dpemail-grid-2 {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.dpemail-grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.dpemail-grid-4 {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.dpemail-grid-auto {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* =============================================================================
+   FORM ELEMENTS
+   ============================================================================= */
+
+/* Form Groups */
+.dpemail-form-group {
+    margin-bottom: var(--dpemail-spacing-lg);
+}
+
+.dpemail-form-group label {
+    display: block;
+    margin-bottom: var(--dpemail-spacing-sm);
+    font-weight: 600;
+    color: var(--dpemail-text);
+    font-size: var(--dpemail-font-size-md);
+}
+
+.dpemail-form-group input,
+.dpemail-form-group select,
+.dpemail-form-group textarea {
+    width: 100%;
+    padding: var(--dpemail-spacing-sm) var(--dpemail-spacing-md);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-md);
+    font-size: var(--dpemail-font-size-md);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dpemail-form-group input:focus,
+.dpemail-form-group select:focus,
+.dpemail-form-group textarea:focus {
+    outline: none;
+    border-color: var(--dpemail-primary);
+    box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.1);
+}
+
+/* Exception for checkboxes and radio buttons */
+.dpemail-form-group input[type="checkbox"],
+.dpemail-form-group input[type="radio"] {
+    width: auto;
+    padding: 0;
+    margin-right: 8px;
+    border: none;
+    vertical-align: middle;
+}
+
+.dpemail-form-group label:has(input[type="checkbox"]),
+.dpemail-form-group label:has(input[type="radio"]) {
+    display: flex;
+    align-items: center;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.dpemail-form-description {
+    margin-top: var(--dpemail-spacing-xs);
+    color: var(--dpemail-text-muted);
+    font-size: var(--dpemail-font-size-sm);
+    line-height: 1.4;
+}
+
+/* Form Rows */
+.dpemail-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--dpemail-spacing-lg);
+}
+
+.dpemail-form-row-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: var(--dpemail-spacing-lg);
+}
+
+/* =============================================================================
+   BUTTONS
+   ============================================================================= */
+
+.dpemail-button-group {
+    display: flex;
+    gap: var(--dpemail-spacing-sm);
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.dpemail-button-group-end {
+    justify-content: flex-end;
+}
+
+.dpemail-button-group-center {
+    justify-content: center;
+}
+
+/* =============================================================================
+   FILTERS AND CONTROLS
+   ============================================================================= */
+
+.dpemail-filters {
+    background: var(--dpemail-bg-white);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-lg);
+    padding: var(--dpemail-spacing-lg);
+    margin-bottom: var(--dpemail-spacing-lg);
+    box-shadow: var(--dpemail-shadow-sm);
+}
+
+.dpemail-filter-group {
+    display: flex;
+    gap: var(--dpemail-spacing-md);
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.dpemail-filter-group input,
+.dpemail-filter-group select {
+    min-width: 150px;
+    padding: var(--dpemail-spacing-sm) var(--dpemail-spacing-md);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-md);
+    font-size: var(--dpemail-font-size-md);
+}
+
+.dpemail-filter-group input:focus,
+.dpemail-filter-group select:focus {
+    outline: none;
+    border-color: var(--dpemail-primary);
+    box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.1);
+}
+
+/* Date Controls */
+.dpemail-date-controls {
+    background: var(--dpemail-bg-white);
+    padding: var(--dpemail-spacing-md) var(--dpemail-spacing-lg);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-md);
+    margin-bottom: var(--dpemail-spacing-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--dpemail-spacing-md);
+}
+
+.dpemail-date-controls label {
+    font-weight: 600;
+    color: var(--dpemail-text);
+    margin-bottom: 0;
+}
+
+.dpemail-date-controls input[type="text"] {
+    padding: var(--dpemail-spacing-sm) var(--dpemail-spacing-md);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-sm);
+    min-width: 200px;
+}
+
+/* =============================================================================
+   TABLES
+   ============================================================================= */
+
+.dpemail-table-container {
+    background: var(--dpemail-bg-white);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-lg);
+    overflow: hidden;
+    box-shadow: var(--dpemail-shadow-sm);
+}
+
+.dpemail-table-container table {
+    margin: 0;
+    border: none;
+}
+
+.dpemail-table-container th,
+.dpemail-table-container td {
+    padding: var(--dpemail-spacing-md) var(--dpemail-spacing-md);
+    vertical-align: middle;
+}
+
+/* =============================================================================
+   STATUS ELEMENTS
+   ============================================================================= */
+
+.dpemail-status-badge {
+    padding: var(--dpemail-spacing-xs) var(--dpemail-spacing-sm);
+    border-radius: 15px;
+    font-size: var(--dpemail-font-size-xs);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+}
+
+.dpemail-status-active {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.dpemail-status-inactive {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.dpemail-status-pending {
+    background: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+.dpemail-status-lead {
+    background: #e2e3f3;
+    color: #3b3f7a;
+    border: 1px solid #c5c8ec;
+}
+
+.dpemail-status-success {
+    background: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+/* =============================================================================
+   NOTICES
+   ============================================================================= */
+
+.dpemail-notice {
+    padding: var(--dpemail-spacing-md);
+    border-radius: var(--dpemail-radius-md);
+    margin-bottom: var(--dpemail-spacing-lg);
+    border-left: 4px solid;
+}
+
+.dpemail-notice-success {
+    background: #d1ecf1;
+    color: #0c5460;
+    border-left-color: var(--dpemail-success);
+}
+
+.dpemail-notice-warning {
+    background: #fff3cd;
+    color: #856404;
+    border-left-color: var(--dpemail-warning);
+}
+
+.dpemail-notice-error {
+    background: #f8d7da;
+    color: #721c24;
+    border-left-color: var(--dpemail-error);
+}
+
+.dpemail-notice-info {
+    background: #d1ecf1;
+    color: #0c5460;
+    border-left-color: var(--dpemail-info);
+}
+
+/* =============================================================================
+   MODALS
+   ============================================================================= */
+
+.dpemail-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dpemail-modal-content {
+    background: var(--dpemail-bg-white);
+    border-radius: var(--dpemail-radius-lg);
+    max-width: 600px;
+    width: 90%;
+    min-width: 320px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: var(--dpemail-shadow-xl);
+    animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dpemail-modal-header {
+    padding: var(--dpemail-spacing-lg);
+    border-bottom: 1px solid var(--dpemail-border-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--dpemail-bg-light);
+    border-radius: var(--dpemail-radius-lg) var(--dpemail-radius-lg) 0 0;
+}
+
+.dpemail-modal-title {
+    margin: 0;
+    color: var(--dpemail-text);
+    font-size: var(--dpemail-font-size-xl);
+    font-weight: 600;
+}
+
+.dpemail-modal-close {
+    background: none;
+    border: none;
+    font-size: var(--dpemail-font-size-2xl);
+    cursor: pointer;
+    color: var(--dpemail-text-muted);
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--dpemail-radius-md);
+    transition: background-color 0.2s ease;
+}
+
+.dpemail-modal-close:hover {
+    background: var(--dpemail-bg-lighter);
+    color: var(--dpemail-text);
+}
+
+.dpemail-modal-body {
+    padding: var(--dpemail-spacing-lg);
+}
+
+.dpemail-modal-body .dpemail-button-group .button {
+    min-width: 80px;
+}
+
+.dpemail-modal-body .dpemail-button-group {
+    margin-top: var(--dpemail-spacing-lg);
+}
+
+/* =============================================================================
+   LOADING STATES
+   ============================================================================= */
+
+.dpemail-loading {
+    opacity: 0.6;
+    pointer-events: none;
+    position: relative;
+}
+
+.dpemail-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--dpemail-primary);
+    border-top: 2px solid transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    transform: translate(-50%, -50%);
+}
+
+@keyframes spin {
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+/* =============================================================================
+   RESPONSIVE DESIGN
+   ============================================================================= */
+
+@media (max-width: 768px) {
+    .dpemail-grid-2,
+    .dpemail-grid-3,
+    .dpemail-grid-4,
+    .dpemail-grid-auto {
+        grid-template-columns: 1fr;
+    }
+    
+    .dpemail-form-row,
+    .dpemail-form-row-3 {
+        grid-template-columns: 1fr;
+    }
+    
+    .dpemail-filter-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .dpemail-filter-group input,
+    .dpemail-filter-group select {
+        min-width: auto;
+        width: 100%;
+    }
+    
+    .dpemail-date-controls {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--dpemail-spacing-sm);
+    }
+    
+    .dpemail-date-controls input[type="text"] {
+        min-width: auto;
+    }
+    
+    .dpemail-button-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .dpemail-button-group .button {
+        width: 100%;
+        text-align: center;
+        min-width: auto;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    
+    /* Modal specific responsive fixes */
+    .dpemail-modal-body .dpemail-button-group {
+        flex-direction: row;
+        justify-content: flex-end;
+        gap: var(--dpemail-spacing-sm);
+    }
+    
+    .dpemail-modal-body .dpemail-button-group .button {
+        width: auto;
+        flex: 0 0 auto;
+        min-width: 80px;
+    }
+}
+
+/* =============================================================================
+   UTILITY CLASSES
+   ============================================================================= */
+
+/* Spacing */
+.dpemail-m-0 { margin: 0; }
+.dpemail-m-sm { margin: var(--dpemail-spacing-sm); }
+.dpemail-m-md { margin: var(--dpemail-spacing-md); }
+.dpemail-m-lg { margin: var(--dpemail-spacing-lg); }
+.dpemail-m-xl { margin: var(--dpemail-spacing-xl); }
+
+.dpemail-mt-0 { margin-top: 0; }
+.dpemail-mt-sm { margin-top: var(--dpemail-spacing-sm); }
+.dpemail-mt-md { margin-top: var(--dpemail-spacing-md); }
+.dpemail-mt-lg { margin-top: var(--dpemail-spacing-lg); }
+.dpemail-mt-xl { margin-top: var(--dpemail-spacing-xl); }
+
+.dpemail-mb-0 { margin-bottom: 0; }
+.dpemail-mb-sm { margin-bottom: var(--dpemail-spacing-sm); }
+.dpemail-mb-md { margin-bottom: var(--dpemail-spacing-md); }
+.dpemail-mb-lg { margin-bottom: var(--dpemail-spacing-lg); }
+.dpemail-mb-xl { margin-bottom: var(--dpemail-spacing-xl); }
+
+.dpemail-p-0 { padding: 0; }
+.dpemail-p-sm { padding: var(--dpemail-spacing-sm); }
+.dpemail-p-md { padding: var(--dpemail-spacing-md); }
+.dpemail-p-lg { padding: var(--dpemail-spacing-lg); }
+.dpemail-p-xl { padding: var(--dpemail-spacing-xl); }
+
+/* Text Alignment */
+.dpemail-text-left { text-align: left; }
+.dpemail-text-center { text-align: center; }
+.dpemail-text-right { text-align: right; }
+
+/* Display */
+.dpemail-flex { display: flex; }
+.dpemail-flex-column { flex-direction: column; }
+.dpemail-flex-wrap { flex-wrap: wrap; }
+.dpemail-justify-center { justify-content: center; }
+.dpemail-justify-between { justify-content: space-between; }
+.dpemail-justify-end { justify-content: flex-end; }
+.dpemail-align-center { align-items: center; }
+.dpemail-align-start { align-items: flex-start; }
+.dpemail-align-end { align-items: flex-end; }
+
+/* Gaps */
+.dpemail-gap-sm { gap: var(--dpemail-spacing-sm); }
+.dpemail-gap-md { gap: var(--dpemail-spacing-md); }
+.dpemail-gap-lg { gap: var(--dpemail-spacing-lg); }
+.dpemail-gap-xl { gap: var(--dpemail-spacing-xl); }
+
+/* Colors */
+.dpemail-text-primary { color: var(--dpemail-primary); }
+.dpemail-text-secondary { color: var(--dpemail-secondary); }
+.dpemail-text-muted { color: var(--dpemail-text-muted); }
+.dpemail-text-success { color: var(--dpemail-success); }
+.dpemail-text-warning { color: var(--dpemail-warning); }
+.dpemail-text-error { color: var(--dpemail-error); }
+
+/* Background Colors */
+.dpemail-bg-white { background-color: var(--dpemail-bg-white); }
+.dpemail-bg-light { background-color: var(--dpemail-bg-light); }
+.dpemail-bg-lighter { background-color: var(--dpemail-bg-lighter); }
+
+/* =============================================================================
+   COLOR PICKER STYLES
+   ============================================================================= */
+
+/* Color picker container styling */
+.dpemail-color-field-container {
+    max-width: 600px;
+    margin-bottom: var(--dpemail-spacing-lg);
+    clear: both;
+    overflow: hidden;
+}
+
+/* WordPress Color Picker - Minimal styling to avoid conflicts */
+/* Let WordPress handle most of the styling, we just ensure visibility */
+.wp-picker-container {
+    display: inline-block;
+}
+
+.wp-picker-container input[type="text"].wp-color-picker {
+    width: 90px;
+    height: 32px;
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-md);
+    padding: 0 var(--dpemail-spacing-sm);
+    font-family: Consolas, Monaco, monospace;
+    font-size: var(--dpemail-font-size-sm);
+    vertical-align: top;
+    margin-left: var(--dpemail-spacing-sm);
+}
+
+.wp-picker-container input[type="text"].wp-color-picker:focus {
+    border-color: var(--dpemail-primary);
+    box-shadow: 0 0 0 1px var(--dpemail-primary);
+    outline: none;
+}
+
+/* Color picker popup styling */
+.wp-picker-holder {
+    background: var(--dpemail-bg-white);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-lg);
+    box-shadow: var(--dpemail-shadow-xl);
+    padding: var(--dpemail-spacing-md);
+    margin-top: var(--dpemail-spacing-sm);
+    z-index: 9999;
+    position: absolute;
+}
+
+.wp-picker-holder .iris-picker {
+    border-radius: var(--dpemail-radius-md);
+    border: 1px solid var(--dpemail-border-light);
+}
+
+.wp-picker-holder .iris-palette {
+    margin-top: var(--dpemail-spacing-sm);
+    border-radius: var(--dpemail-radius-md);
+}
+
+/* Clear button styling */
+.wp-picker-clear {
+    background: var(--dpemail-bg-light);
+    border: 1px solid var(--dpemail-border);
+    border-radius: var(--dpemail-radius-md);
+    color: var(--dpemail-text);
+    cursor: pointer;
+    display: inline-block;
+    height: 32px;
+    line-height: 30px;
+    margin-left: var(--dpemail-spacing-sm);
+    padding: 0 var(--dpemail-spacing-sm);
+    text-decoration: none;
+    transition: all 0.2s ease;
+    vertical-align: top;
+    font-size: var(--dpemail-font-size-sm);
+}
+
+.wp-picker-clear:hover {
+    background: var(--dpemail-bg-lighter);
+    border-color: var(--dpemail-border);
+    color: var(--dpemail-text);
+    text-decoration: none;
+}
+
+.wp-picker-clear:focus {
+    border-color: var(--dpemail-primary);
+    box-shadow: 0 0 0 1px var(--dpemail-primary);
+    outline: none;
+}
+
+/* Form table integration */
+.form-table .dpemail-color-field-container {
+    padding: var(--dpemail-spacing-sm) 0;
+}
+
+/* Hide any leftover empty elements from color picker transformation */
+.dpemail-color-field-container .wp-picker-input-wrapper {
+    display: inline-block;
+    vertical-align: top;
+}
+
+/* Style the description text within the color picker container */
+.dpemail-color-field-container .color-picker-description {
+    margin-top: var(--dpemail-spacing-sm);
+    margin-bottom: 0;
+    color: var(--dpemail-text-muted);
+    font-size: var(--dpemail-font-size-sm);
+    line-height: 1.4;
+    clear: both;
+}
+
+/* Hide empty iris containers that might be leftover */
+.dpemail-color-field-container .iris-picker:empty,
+.dpemail-color-field-container .wp-picker-holder:empty {
+    display: none;
+}
+
+/* Fix color picker text input positioning */
+.wp-picker-container .wp-picker-input-wrapper {
+    display: inline-block;
+    vertical-align: top;
+}
+
+/* Ensure color picker doesn't create extra whitespace */
+.wp-picker-container .wp-picker-holder {
+    position: absolute;
+    display: none !important;
+}
+
+.wp-picker-container .wp-picker-holder.wp-picker-active {
+    display: block !important;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 782px) {
+    .wp-picker-container {
+        display: block;
+        margin-bottom: var(--dpemail-spacing-sm);
+    }
+    
+    .wp-picker-container .wp-color-result {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: var(--dpemail-spacing-xs);
+    }
+    
+    .wp-picker-container input[type="text"].wp-color-picker {
+        width: 100%;
+        margin: var(--dpemail-spacing-xs) 0 0 0;
+    }
+    
+    .wp-picker-clear {
+        width: 100%;
+        margin: var(--dpemail-spacing-xs) 0 0 0;
+        text-align: center;
+    }
+}

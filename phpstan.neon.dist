@@ -1,0 +1,33 @@
+includes:
+    - vendor/szepeviktor/phpstan-wordpress/extension.neon
+    - phpstan-baseline.neon
+
+parameters:
+    level: 6
+    phpVersion: 80200
+
+    paths:
+        - src
+        - dp-email-newsletter.php
+        - uninstall.php
+
+    excludePaths:
+        - vendor
+        - node_modules
+        - dist
+        - build
+        - tests
+        - assets/vendor
+
+    # Treat PHPDoc types as hints, not facts. Matches netresearch php-modernization guidance.
+    treatPhpDocTypesAsCertain: false
+
+    ignoreErrors:
+        -
+            identifier: missingType.iterableValue
+        # WooCommerce symbols — plugin integration is optional, so WC functions aren't
+        # always discoverable during analysis. Narrow these when WC stubs are added.
+        -
+            message: '#Function wc_[a-z_]+ not found\.#'
+        -
+            message: '#(Class|Instantiated class) WC_[A-Za-z_]+ not found\.#'

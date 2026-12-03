@@ -1,0 +1,6 @@
+email,first_name,last_name,status
+test1@example.com,John,Doe,active
+test2@example.com,Jane,Smith,pending
+test3@example.com,Bob,Johnson,active
+invalid-email,Bad,Email,active
+test4@example.com,Alice,Brown,inactive
